@@ -1,0 +1,41 @@
+# Deploy `web/` over FTP when `main` is updated.
+#
+# Typical flow: work on `feature/...` → open PR → merge to `main` →
+# GitHub runs a `push` on `main` and this workflow uploads the site.
+#
+# Manual: Actions tab → "Deploy web to FTP" → Run workflow.
+
+name: Deploy web to FTP
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "web/**"
+      - ".github/workflows/deploy-ftp.yml"
+
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-ftp-main
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # SamKirkland/FTP-Deploy-Action: local-dir and server-dir must end with /
+      # https://github.com/SamKirkland/FTP-Deploy-Action
+      - name: Deploy to FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./web/
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          dangerous-clean-slate: false

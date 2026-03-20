@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Noticias Felizzola Ingeniería." />
+    <title>Noticias | Felizzola Ingeniería</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="blog">
+    <a class="skip-link" href="#main" data-i18n="nav.home">Inicio</a>
+    <header class="site-header site-header--editorial">
+      <div class="container site-header__inner">
+        <a class="logo logo--brand" href="index.html">
+          <img
+            class="logo__mark"
+            src="assets/icons/logo_transparent.png"
+            width="48"
+            height="48"
+            alt=""
+            aria-hidden="true"
+          />
+          <span class="logo__name" data-i18n="brand.companyName">Felizzola Ingeniería</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n="nav.openMenu"
+        >
+          Menú
+        </button>
+        <nav class="nav" data-nav aria-label="Principal">
+          <a href="index.html#hero" data-i18n="nav.home">Inicio</a>
+          <a href="index.html#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="index.html#proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a href="index.html#nosotros" data-i18n="nav.about">Nosotros</a>
+          <a href="blog.html" data-i18n="nav.blog">Noticias</a>
+          <a href="contacto.html" class="nav__cta" data-i18n="nav.contact">Contacto</a>
+          <div class="lang-switcher" role="group" aria-label="Idioma">
+            <span aria-hidden="true" data-i18n="nav.language">Idioma</span>
+            <button type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <h1 class="section__title" data-i18n="blog.pageTitle"></h1>
+        <p class="section__intro" data-i18n="blog.pageLead"></p>
+        <div data-blog-list></div>
+      </div>
+    </main>
+
+    <footer class="site-footer site-footer--editorial">
+      <div class="container footer-editorial">
+        <div class="footer-editorial__brand">
+          <strong class="footer-logo" data-i18n="footer.rights"></strong>
+          <p class="footer-tagline" data-i18n="footer.tagline"></p>
+        </div>
+        <div class="footer-editorial__nav">
+          <span class="footer-label" data-i18n="nav.home"></span>
+          <a href="index.html#servicios" data-i18n="nav.services"></a>
+          <a href="index.html#proyectos" data-i18n="nav.projects"></a>
+          <a href="contacto.html" data-i18n="nav.contact"></a>
+        </div>
+        <div class="footer-editorial__contact">
+          <a href="mailto:angela.cuervo@felizzola.com.co">angela.cuervo@felizzola.com.co</a>
+          <span>Bogotá, Colombia</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="blog.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

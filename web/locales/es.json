@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Felizzola Ingeniería | Diseño, construcción, consultoría e interventoría",
+    "description": "Compañía integradora en ingeniería civil en Bogotá. Más de tres décadas en diseño estructural, geotecnia, construcción e interventoría.",
+    "contactTitle": "Contacto | Felizzola Ingeniería",
+    "contactDescription": "Escríbanos o visítenos en Bogotá. Felizzola Ingeniería — construcción, consultoría e interventoría.",
+    "blogTitle": "Noticias | Felizzola Ingeniería",
+    "blogDescription": "Actualidad y perspectivas de Felizzola Ingeniería.",
+    "postTitleSuffix": " | Felizzola Ingeniería"
+  },
+  "brand": {
+    "companyName": "Felizzola Ingeniería"
+  },
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "about": "Nosotros",
+    "blog": "Noticias",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma"
+  },
+  "hero": {
+    "kicker": "Ingeniería civil integral · Bogotá",
+    "title": "Infraestructura que sostiene el país.",
+    "subtitle": "Diseñamos, construimos, asesoramos e intervenimos obras civiles con rigor técnico, trabajo multidisciplinar y metodología colaborativa BIM.",
+    "ctaPrimary": "Hablemos de su proyecto",
+    "ctaSecondary": "Ver servicios"
+  },
+  "home": {
+    "trustTitle": "Excelencia que atraviesa el tiempo",
+    "trustText": "Instituciones públicas, consorcios y clientes privados confían en nuestra capacidad técnica, la calidad de los entregables y el cumplimiento en consultoría, diseño e interventoría.",
+    "pillar1Title": "Personas y especialidades",
+    "pillar1Text": "Geotecnia, estructuras, hidrosanitario, ambiental, transporte, eléctrico y arquitectura: equipos coordinados para proyectos complejos.",
+    "pillar2Title": "Innovación aplicada",
+    "pillar2Text": "Metodología BIM, trabajo colaborativo y actualización continua para reducir riesgos entre diseño y obra.",
+    "pillar3Title": "Cumplimiento y transparencia",
+    "pillar3Text": "RUP vigente, trazabilidad documental y cultura de interventoría objetiva cuando el proyecto lo exige.",
+    "storyTitle": "Más de tres décadas en ingeniería civil",
+    "storyText": "Desde 1991 en Bogotá integramos diseño, construcción, consultoría e interventoría para infraestructura social, institucional y urbana en Colombia.",
+    "ctaTitle": "¿Planea una obra o un estudio?",
+    "ctaLead": "Cuéntenos su reto: respondemos con criterio técnico y plazos realistas.",
+    "sectorsKicker": "Sectores donde aportamos",
+    "pillarsHeading": "Por qué trabajar con nosotros"
+  },
+  "stats": {
+    "since": "Desde",
+    "yearsHint": "años de trayectoria",
+    "experienceLabel": "Años de experiencia",
+    "yearsWord": "años",
+    "rup": "RUP activo",
+    "nitLabel": "NIT"
+  },
+  "services": {
+    "title": "Qué hacemos",
+    "intro": "Cuatro líneas de negocio alineadas con nuestro objeto social y la demanda del sector público y privado en Colombia.",
+    "designTitle": "Diseño y estudios",
+    "designText": "Ingeniería estructural y geotécnica, vías y pavimentos, hidrosanitario, eléctrico, arquitectura de apoyo, vulnerabilidad sísmica, patología y reforzamiento.",
+    "buildTitle": "Construcción",
+    "buildText": "Ejecución de obras civiles urbanas e infraestructura complementaria, con control de calidad y cumplimiento contractual.",
+    "consultTitle": "Consultoría",
+    "consultText": "Asesoría técnica en todas las fases del proyecto: estudios previos, optimización de diseños, revisión de terceros y acompañamiento a licitaciones.",
+    "supervisionTitle": "Interventoría",
+    "supervisionText": "Supervisión técnica, administrativa, financiera y legal cuando el proyecto lo requiere, asegurando trazabilidad y objetividad.",
+    "bimTitle": "BIM y coordinación",
+    "bimText": "Equipos actualizados en metodología colaborativa BIM para integrar disciplinas y reducir riesgos en diseño y obra."
+  },
+  "sectors": {
+    "title": "Sectores",
+    "health": "Salud e institucional",
+    "healthDesc": "Hospitales, clínicas y sedes de fuerzas y entidades públicas.",
+    "education": "Educación",
+    "educationDesc": "Colegios, universidades y espacios culturales y deportivos.",
+    "transport": "Vías y movilidad",
+    "transportDesc": "Pavimentos, cicloinfraestructura, puentes y obras de detalle urbano.",
+    "urban": "Urbano y territorial",
+    "urbanDesc": "Mejoramiento integral, espacio público y proyectos con enfoque social."
+  },
+  "about": {
+    "title": "Nosotros",
+    "lead": "Felizzola Ingeniería Ltda. es una compañía integradora en ingeniería civil, constituida el 19 de diciembre de 1991 en Bogotá. Acompañamos al sector público y privado con ética profesional, cumplimiento y mejora continua.",
+    "missionTitle": "Misión",
+    "missionText": "Planificar, diseñar, construir y supervisar proyectos de arquitectura e ingeniería civil con alta calidad y efectividad, contribuyendo al desarrollo de nuestros clientes y al progreso de la infraestructura del país.",
+    "visionTitle": "Visión",
+    "visionText": "Ampliar nuestro posicionamiento como constructora, consultora e interventora líder en el mercado, con excelencia, calidad y cumplimiento, explorando nuevas técnicas basadas en la capacitación continua de nuestro personal.",
+    "valuesTitle": "Valores",
+    "valuesList": "Ética profesional · Responsabilidad · Calidad · Cumplimiento · Desarrollo humano",
+    "legalTitle": "Datos legales",
+    "legalText": "Matrícula mercantil No. 481391. NIT 800.152.502. Registro Único de Proponentes (RUP) No. 5149 (2008), renovado a la fecha. Oficinas: Calle 6 A No. 75–34, Bogotá D.C."
+  },
+  "projects": {
+    "title": "Proyectos destacados",
+    "intro": "Una muestra de nuestra experiencia reciente y emblemática. Clasificados por línea de servicio.",
+    "filterAll": "Todos",
+    "filterDesign": "Diseño",
+    "filterBuild": "Construcción",
+    "filterSupervision": "Interventoría",
+    "typeDesign": "Diseño",
+    "typeBuild": "Construcción",
+    "typeSupervision": "Interventoría"
+  },
+  "news": {
+    "title": "Últimas noticias",
+    "viewAll": "Ver todas",
+    "readMore": "Leer más"
+  },
+  "blog": {
+    "pageTitle": "Noticias",
+    "pageLead": "Comunicados, miradas técnicas y actualidad de la firma.",
+    "readMore": "Leer más",
+    "back": "Volver al blog",
+    "empty": "Próximamente publicaremos noticias aquí.",
+    "notFound": "No encontramos esta entrada.",
+    "notFoundLead": "El enlace puede ser incorrecto o el artículo fue retirado.",
+    "missingLocale": "Este artículo aún no tiene versión en su idioma; mostramos la versión en español."
+  },
+  "contact": {
+    "pageTitle": "Contacto",
+    "pageLead": "Cuéntenos su necesidad. Responderemos desde nuestras oficinas en Bogotá.",
+    "addressLabel": "Dirección",
+    "address": "Calle 6 A No. 75–34, Bogotá D.C., Colombia",
+    "phonesLabel": "Teléfonos",
+    "emailLabel": "Correo",
+    "webLabel": "Web",
+    "hoursLabel": "Horario",
+    "hours": "Lunes a viernes, 8:00 a.m. – 6:00 p.m. (sujeto a confirmación)",
+    "formTitle": "Envíenos un mensaje",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "submit": "Enviar",
+    "submitNote": "El envío abrirá su cliente de correo con el mensaje preparado. Para formularios con envío directo al servidor se requiere un backend adicional.",
+    "mapAria": "Mapa de ubicación de Felizzola Ingeniería en Bogotá"
+  },
+  "formErrors": {
+    "name": "Indique su nombre.",
+    "email": "Indique un correo válido.",
+    "message": "Escriba un mensaje (mínimo 10 caracteres)."
+  },
+  "footer": {
+    "rights": "Felizzola Ingeniería Ltda.",
+    "tagline": "Construcción · Consultoría · Interventoría",
+    "privacy": "Sitio informativo. Los datos del formulario no se almacenan en servidor sin integración explícita."
+  },
+  "featuredProjects": [
+    {
+      "id": "tintal",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "Hospital El Tintal — cubiertas",
+      "summary": "Diseños de cubiertas livianas perimetrales y cubierta de área técnica, Subred Sur Occidente."
+    },
+    {
+      "id": "policia-oncologia",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "Hospital Central de la Policía — oncología y cardiología",
+      "summary": "Diseño estructural y geotécnico para adecuación de áreas de oncología, cardiología y diagnóstico invasivo. Universidad Distrital Francisco José de Caldas."
+    },
+    {
+      "id": "bicipuente",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "IDU — BiciPuente Tibanica",
+      "summary": "Diseño estructural y de pavimentos para infraestructura ciclista."
+    },
+    {
+      "id": "corredor-verde",
+      "category": "supervision",
+      "year": "2023",
+      "title": "Corredor Verde",
+      "summary": "Interventoría de pavimentos."
+    },
+    {
+      "id": "cerros",
+      "category": "supervision",
+      "year": "2020",
+      "title": "Cerros Nororientales — nodo comercial",
+      "summary": "Interventoría integral a estudios y diseños definitivos; componente estructural y geotécnico."
+    },
+    {
+      "id": "esinc",
+      "category": "construction",
+      "year": "2021",
+      "title": "Reconstrucción ESINC — ESPAM",
+      "summary": "Reconstrucción sede Escuela de Investigación Criminal y unidad médica, Dirección de Sanidad, Policía Nacional, Bogotá."
+    },
+    {
+      "id": "engativa",
+      "category": "design",
+      "year": "2019",
+      "title": "Hospital de Engativá",
+      "summary": "Estudio de vulnerabilidad sísmica, diagnóstico estructural y análisis de capacidad de carga. Consorcio Salud Bogotá."
+    },
+    {
+      "id": "san-cristobal",
+      "category": "design",
+      "year": "2019",
+      "title": "Parque Metropolitano San Cristóbal",
+      "summary": "Diseño estructural del centro recreativo, deportivo y cultural. IDRD."
+    },
+    {
+      "id": "colegios-sed",
+      "category": "design",
+      "year": "2003–2004",
+      "title": "Red de colegios — Secretaría de Educación",
+      "summary": "Consultoría en vulnerabilidad sísmica, diagnóstico y reforzamiento para múltiples instituciones educativas en Bogotá."
+    },
+    {
+      "id": "curumani",
+      "category": "design",
+      "year": "1997",
+      "title": "Puente colgante — Curumaní",
+      "summary": "Diseño de puente colgante de 32 m sobre el río Animito, Cesar."
+    }
+  ]
+}

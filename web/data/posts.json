@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "bienvenida-sitio-web",
+    "date": "2025-03-15",
+    "tags": ["empresa", "comunicación"],
+    "es": {
+      "title": "Una nueva presencia digital para Felizzola Ingeniería",
+      "excerpt": "Refuerzamos nuestro compromiso con clientes y aliados con un sitio claro, bilingüe y centrado en nuestros servicios de ingeniería civil.",
+      "body": "<p>En Felizzola Ingeniería llevamos más de tres décadas planificando, diseñando, construyendo e interviniendo obras que fortalecen la infraestructura de Colombia.</p><p>Este sitio resume nuestras cuatro grandes líneas —diseño y estudios, construcción, consultoría e interventoría— y muestra una muestra curada de proyectos en salud, educación, vías e instituciones públicas.</p><p>Si desea conversar sobre un estudio, una obra o una supervisión, <a href=\"contacto.html\">escríbanos</a>; con gusto evaluamos su necesidad.</p>"
+    },
+    "en": {
+      "title": "A new digital home for Felizzola Ingeniería",
+      "excerpt": "We are strengthening how clients and partners find us: a clear, bilingual site focused on our civil engineering services.",
+      "body": "<p>For more than three decades, Felizzola Ingeniería has planned, designed, built and supervised works that strengthen Colombia’s infrastructure.</p><p>This site summarizes our four main lines —design & studies, construction, consulting and construction supervision— and highlights selected projects in health, education, roads and public institutions.</p><p>If you would like to discuss a study, a project or supervision, <a href=\"contacto.html\">contact us</a>; we will gladly review your needs.</p>"
+    }
+  },
+  {
+    "slug": "bim-coordinacion-disciplinas",
+    "date": "2025-02-20",
+    "tags": ["BIM", "metodología"],
+    "es": {
+      "title": "BIM como lenguaje común entre disciplinas",
+      "excerpt": "La coordinación colaborativa reduce retrabajos y alinea estructura, geotecnia, instalaciones y arquitectura antes de obra.",
+      "body": "<p>Los proyectos de infraestructura y edificación exigen decisiones tempranas y consistentes. Por eso nuestros equipos incorporan metodología <strong>BIM</strong> (Building Information Modeling) para integrar modelos, detectar interferencias y documentar de forma trazable.</p><p>El resultado es un flujo más predecible entre diseño y construcción, especialmente valioso en hospitales, campus educativos y obras urbanas complejas.</p>"
+    },
+    "en": {
+      "title": "BIM as a common language across disciplines",
+      "excerpt": "Collaborative coordination cuts rework and aligns structure, geotechnics, systems and architecture before construction.",
+      "body": "<p>Infrastructure and building projects demand early, consistent decisions. Our teams use <strong>BIM</strong> (Building Information Modeling) to integrate models, catch clashes and document with traceability.</p><p>The outcome is a more predictable path from design to construction — especially valuable for hospitals, education campuses and complex urban works.</p>"
+    }
+  },
+  {
+    "slug": "infraestructura-salud",
+    "date": "2025-01-10",
+    "tags": ["salud", "estructuras"],
+    "es": {
+      "title": "Ingeniería estructural y geotécnica en el sector salud",
+      "excerpt": "Ampliaciones y adecuaciones hospitalarias combinan cargas vivas exigentes, equipos sensibles y continuidad operativa.",
+      "body": "<p>El sector salud en Colombia continúa transformando sus instalaciones: nuevas torres de atención, unidades de alta complejidad y mejoras sísmicas en edificaciones existentes.</p><p>Nuestra experiencia incluye estudios de vulnerabilidad, refuerzos y diseños para ampliaciones donde la precisión estructural y geotécnica es crítica para seguridad y cronograma.</p><p>Cada intervención se aborda con criterios de calidad, cumplimiento normativo y coordinación con equipos médicos y de obra.</p>"
+    },
+    "en": {
+      "title": "Structural and geotechnical engineering in healthcare",
+      "excerpt": "Hospital expansions and upgrades combine demanding live loads, sensitive equipment and operational continuity.",
+      "body": "<p>Colombia’s healthcare sector keeps evolving its facilities: new care towers, high-complexity units and seismic improvements to existing buildings.</p><p>Our experience includes vulnerability studies, strengthening and design for expansions where structural and geotechnical precision is critical for safety and schedule.</p><p>Each assignment is handled with quality, regulatory compliance and coordination with medical and construction teams.</p>"
+    }
+  }
+]

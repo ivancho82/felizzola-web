@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Felizzola Ingeniería | Design, construction, consulting & construction supervision",
+    "description": "Integrated civil engineering firm in Bogotá. Three decades of structural design, geotechnics, construction and construction supervision.",
+    "contactTitle": "Contact | Felizzola Ingeniería",
+    "contactDescription": "Write to us or visit us in Bogotá. Felizzola Ingeniería — construction, consulting and supervision.",
+    "blogTitle": "News | Felizzola Ingeniería",
+    "blogDescription": "Updates and insights from Felizzola Ingeniería.",
+    "postTitleSuffix": " | Felizzola Ingeniería"
+  },
+  "brand": {
+    "companyName": "Felizzola Ingeniería"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "blog": "News",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "hero": {
+    "kicker": "Integrated civil engineering · Bogotá",
+    "title": "Infrastructure that supports the country.",
+    "subtitle": "We design, build, advise and supervise civil works with technical rigor, multidisciplinary teams and collaborative BIM methodology.",
+    "ctaPrimary": "Discuss your project",
+    "ctaSecondary": "Explore services"
+  },
+  "home": {
+    "trustTitle": "Excellence built to last",
+    "trustText": "Public agencies, consortiums and private clients rely on our technical depth, deliverable quality and compliance across consulting, design and construction supervision.",
+    "pillar1Title": "People & disciplines",
+    "pillar1Text": "Geotechnics, structures, MEP-related civil work, environment, transport, electrical and architecture: coordinated teams for complex projects.",
+    "pillar2Title": "Applied innovation",
+    "pillar2Text": "BIM methodology, collaborative workflows and continuous training to reduce risk from design to site.",
+    "pillar3Title": "Compliance & transparency",
+    "pillar3Text": "Active RUP registration, document traceability and objective supervision culture when projects demand it.",
+    "storyTitle": "Three decades in civil engineering",
+    "storyText": "Since 1991 in Bogotá we have integrated design, construction, consulting and supervision for social, institutional and urban infrastructure across Colombia.",
+    "ctaTitle": "Planning a project or a study?",
+    "ctaLead": "Tell us your challenge — we respond with technical judgement and realistic timelines.",
+    "sectorsKicker": "Sectors we support",
+    "pillarsHeading": "Why work with us"
+  },
+  "stats": {
+    "since": "Since",
+    "yearsHint": "years of experience",
+    "experienceLabel": "Years of experience",
+    "yearsWord": "years",
+    "rup": "Active RUP",
+    "nitLabel": "Tax ID (NIT)"
+  },
+  "services": {
+    "title": "What we do",
+    "intro": "Four business lines aligned with our corporate purpose and demand from public and private clients in Colombia.",
+    "designTitle": "Design & studies",
+    "designText": "Structural and geotechnical engineering, roads and pavements, plumbing and sanitation, electrical, supporting architecture, seismic vulnerability, pathology and strengthening.",
+    "buildTitle": "Construction",
+    "buildText": "Delivery of urban civil works and complementary infrastructure, with quality control and contractual compliance.",
+    "consultTitle": "Consulting",
+    "consultText": "Technical advisory across the project lifecycle: early studies, design optimization, third-party review and bidding support.",
+    "supervisionTitle": "Construction supervision",
+    "supervisionText": "Technical, administrative, financial and legal oversight when the project requires it, ensuring traceability and objectivity.",
+    "bimTitle": "BIM & coordination",
+    "bimText": "Teams trained in collaborative BIM methodology to integrate disciplines and reduce risk in design and construction."
+  },
+  "sectors": {
+    "title": "Sectors",
+    "health": "Health & institutional",
+    "healthDesc": "Hospitals, clinics and facilities for public forces and agencies.",
+    "education": "Education",
+    "educationDesc": "Schools, universities and cultural and sports venues.",
+    "transport": "Roads & mobility",
+    "transportDesc": "Pavements, cycling infrastructure, bridges and urban works.",
+    "urban": "Urban & territorial",
+    "urbanDesc": "Integrated upgrading, public space and socially focused projects."
+  },
+  "about": {
+    "title": "About us",
+    "lead": "Felizzola Ingeniería Ltda. is an integrated civil engineering company incorporated on December 19, 1991 in Bogotá. We support public and private clients with professional ethics, compliance and continuous improvement.",
+    "missionTitle": "Mission",
+    "missionText": "To plan, design, build and supervise architecture and civil engineering projects with high quality and effectiveness, contributing to our clients’ development and the country’s infrastructure progress.",
+    "visionTitle": "Vision",
+    "visionText": "To broaden our position as a leading contractor, consultant and supervisor in the market, with excellence, quality and compliance, exploring new techniques based on continuous training of our people.",
+    "valuesTitle": "Values",
+    "valuesList": "Professional ethics · Responsibility · Quality · Compliance · Human development",
+    "legalTitle": "Legal information",
+    "legalText": "Commercial registration No. 481391. Tax ID (NIT) 800.152.502. Unique Bidders Registry (RUP) No. 5149 (2008), renewed to date. Offices: Calle 6 A No. 75–34, Bogotá D.C., Colombia."
+  },
+  "projects": {
+    "title": "Featured projects",
+    "intro": "A sample of recent and landmark experience, grouped by service line.",
+    "filterAll": "All",
+    "filterDesign": "Design",
+    "filterBuild": "Construction",
+    "filterSupervision": "Supervision",
+    "typeDesign": "Design",
+    "typeBuild": "Construction",
+    "typeSupervision": "Supervision"
+  },
+  "news": {
+    "title": "Latest news",
+    "viewAll": "View all",
+    "readMore": "Read more"
+  },
+  "blog": {
+    "pageTitle": "News",
+    "pageLead": "Announcements, technical perspectives and firm updates.",
+    "readMore": "Read more",
+    "back": "Back to news",
+    "empty": "News will appear here soon.",
+    "notFound": "We could not find this article.",
+    "notFoundLead": "The link may be wrong or the article was removed.",
+    "missingLocale": "This article is not yet available in your language; showing the Spanish version."
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageLead": "Tell us what you need. We will respond from our Bogotá offices.",
+    "addressLabel": "Address",
+    "address": "Calle 6 A No. 75–34, Bogotá D.C., Colombia",
+    "phonesLabel": "Phones",
+    "emailLabel": "Email",
+    "webLabel": "Website",
+    "hoursLabel": "Hours",
+    "hours": "Monday to Friday, 8:00 a.m. – 6:00 p.m. (confirm by phone)",
+    "formTitle": "Send us a message",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send",
+    "submitNote": "Submitting will open your email client with a pre-filled message. Direct server-side submission requires a backend.",
+    "mapAria": "Map showing Felizzola Ingeniería office location in Bogotá"
+  },
+  "formErrors": {
+    "name": "Please enter your name.",
+    "email": "Please enter a valid email.",
+    "message": "Please enter a message (at least 10 characters)."
+  },
+  "footer": {
+    "rights": "Felizzola Ingeniería Ltda.",
+    "tagline": "Construction · Consulting · Supervision",
+    "privacy": "Informational site. Form data is not stored on a server without explicit integration."
+  },
+  "featuredProjects": [
+    {
+      "id": "tintal",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "El Tintal Hospital — roofs",
+      "summary": "Design of lightweight perimeter roofs and technical area roof, South West Subnetwork."
+    },
+    {
+      "id": "policia-oncologia",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "National Police Central Hospital — oncology & cardiology",
+      "summary": "Structural and geotechnical design for oncology, cardiology and invasive diagnostics areas. Francisco José de Caldas District University."
+    },
+    {
+      "id": "bicipuente",
+      "category": "design",
+      "year": "2023–2024",
+      "title": "Bogotá IDU — Tibanica bike bridge",
+      "summary": "Structural and pavement design for cycling infrastructure."
+    },
+    {
+      "id": "corredor-verde",
+      "category": "supervision",
+      "year": "2023",
+      "title": "Corredor Verde",
+      "summary": "Pavement construction supervision."
+    },
+    {
+      "id": "cerros",
+      "category": "supervision",
+      "year": "2020",
+      "title": "Cerros Nororientales — commercial node",
+      "summary": "Comprehensive supervision of definitive studies and designs; structural and geotechnical component."
+    },
+    {
+      "id": "esinc",
+      "category": "construction",
+      "year": "2021",
+      "title": "ESINC — ESPAM reconstruction",
+      "summary": "Reconstruction of Criminal Investigation School headquarters and medical unit, National Police Health Directorate, Bogotá."
+    },
+    {
+      "id": "engativa",
+      "category": "design",
+      "year": "2019",
+      "title": "Engativá Hospital",
+      "summary": "Seismic vulnerability study, structural diagnosis and load-capacity analysis. Bogotá Health Consortium."
+    },
+    {
+      "id": "san-cristobal",
+      "category": "design",
+      "year": "2019",
+      "title": "San Cristóbal Metropolitan Park",
+      "summary": "Structural design of the recreational, sports and cultural center. IDRD."
+    },
+    {
+      "id": "colegios-sed",
+      "category": "design",
+      "year": "2003–2004",
+      "title": "School network — Education Secretariat",
+      "summary": "Consulting on seismic vulnerability, diagnosis and strengthening for multiple schools in Bogotá."
+    },
+    {
+      "id": "curumani",
+      "category": "design",
+      "year": "1997",
+      "title": "Suspension bridge — Curumaní",
+      "summary": "Design of a 32 m suspension bridge over the Animito River, Cesar."
+    }
+  ]
+}

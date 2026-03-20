@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contacto Felizzola Ingeniería, Bogotá." />
+    <title>Contacto | Felizzola Ingeniería</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main" data-i18n="nav.home">Inicio</a>
+    <header class="site-header site-header--editorial">
+      <div class="container site-header__inner">
+        <a class="logo logo--brand" href="index.html">
+          <img
+            class="logo__mark"
+            src="assets/icons/logo_transparent.png"
+            width="48"
+            height="48"
+            alt=""
+            aria-hidden="true"
+          />
+          <span class="logo__name" data-i18n="brand.companyName">Felizzola Ingeniería</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n="nav.openMenu"
+        >
+          Menú
+        </button>
+        <nav class="nav" data-nav aria-label="Principal">
+          <a href="index.html#hero" data-i18n="nav.home">Inicio</a>
+          <a href="index.html#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="index.html#proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a href="index.html#nosotros" data-i18n="nav.about">Nosotros</a>
+          <a href="blog.html" data-i18n="nav.blog">Noticias</a>
+          <a href="contacto.html" class="nav__cta" data-i18n="nav.contact">Contacto</a>
+          <div class="lang-switcher" role="group" aria-label="Idioma">
+            <span aria-hidden="true" data-i18n="nav.language">Idioma</span>
+            <button type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <h1 class="section__title" data-i18n="contact.pageTitle"></h1>
+        <p class="section__intro" data-i18n="contact.pageLead"></p>
+
+        <div class="contact-layout">
+          <div>
+            <div class="contact-block" style="margin-bottom: 1.5rem">
+              <h2 data-i18n="contact.addressLabel"></h2>
+              <p data-i18n="contact.address"></p>
+            </div>
+            <div class="contact-block" style="margin-bottom: 1.5rem">
+              <h2 data-i18n="contact.phonesLabel"></h2>
+              <p>
+                <a href="tel:+5760117034015">+57 601 17034015</a> ·
+                <a href="tel:+576017591838">+57 601 7591838</a> ·
+                <a href="tel:+573102941646">+57 310 2941646</a>
+              </p>
+              <p>
+                <span data-i18n="contact.emailLabel"></span>:
+                <a href="mailto:angela.cuervo@felizzola.com.co">angela.cuervo@felizzola.com.co</a>
+              </p>
+            </div>
+            <div class="contact-block">
+              <h2 data-i18n="contact.hoursLabel"></h2>
+              <p data-i18n="contact.hours"></p>
+            </div>
+            <div class="map-embed">
+              <iframe
+                title="Mapa"
+                loading="lazy"
+                src="https://maps.google.com/maps?q=Calle+6a+%2375-34+Bogot%C3%A1+Colombia&z=16&output=embed"
+                data-i18n-aria-label="contact.mapAria"
+              ></iframe>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="section__title" style="font-size: 1.35rem" data-i18n="contact.formTitle"></h2>
+            <form data-contact-form novalidate>
+              <div class="form-group">
+                <label for="name" data-i18n="contact.name"></label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <p class="form-error" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="email" data-i18n="contact.email"></label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+                <p class="form-error" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="phone" data-i18n="contact.phone"></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="message" data-i18n="contact.message"></label>
+                <textarea id="message" name="message" required></textarea>
+                <p class="form-error" role="alert"></p>
+              </div>
+              <button type="submit" class="btn btn--primary" data-i18n="contact.submit"></button>
+              <p class="form-note" data-i18n="contact.submitNote"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer site-footer--editorial">
+      <div class="container footer-editorial">
+        <div class="footer-editorial__brand">
+          <strong class="footer-logo" data-i18n="footer.rights"></strong>
+          <p class="footer-tagline" data-i18n="footer.tagline"></p>
+        </div>
+        <div class="footer-editorial__nav">
+          <span class="footer-label" data-i18n="nav.home"></span>
+          <a href="index.html#servicios" data-i18n="nav.services"></a>
+          <a href="index.html#proyectos" data-i18n="nav.projects"></a>
+          <a href="blog.html" data-i18n="nav.blog"></a>
+        </div>
+        <div class="footer-editorial__contact">
+          <a href="mailto:angela.cuervo@felizzola.com.co">angela.cuervo@felizzola.com.co</a>
+          <span>Bogotá, Colombia</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="blog.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

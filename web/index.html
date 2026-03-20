@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Felizzola Ingeniería — diseño, construcción, consultoría e interventoría en Bogotá."
+    />
+    <title>Felizzola Ingeniería</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home" class="page-home">
+    <a class="skip-link" href="#main" data-i18n="nav.home">Inicio</a>
+    <header class="site-header site-header--editorial">
+      <div class="container site-header__inner">
+        <a class="logo logo--brand" href="index.html">
+          <img
+            class="logo__mark"
+            src="assets/icons/logo_transparent.png"
+            width="48"
+            height="48"
+            alt=""
+            aria-hidden="true"
+          />
+          <span class="logo__name" data-i18n="brand.companyName">Felizzola Ingeniería</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n="nav.openMenu"
+        >
+          Menú
+        </button>
+        <nav class="nav" data-nav aria-label="Principal">
+          <a href="index.html#hero" data-i18n="nav.home">Inicio</a>
+          <a href="index.html#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="index.html#proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a href="index.html#nosotros" data-i18n="nav.about">Nosotros</a>
+          <a href="blog.html" data-i18n="nav.blog">Noticias</a>
+          <a href="contacto.html" class="nav__cta" data-i18n="nav.contact">Contacto</a>
+          <div class="lang-switcher" role="group" aria-label="Idioma">
+            <span aria-hidden="true" data-i18n="nav.language">Idioma</span>
+            <button type="button" data-lang-btn="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-cinematic" id="hero">
+        <div class="hero-cinematic__bg" aria-hidden="true"></div>
+        <div class="hero-cinematic__veil" aria-hidden="true"></div>
+        <div class="container hero-cinematic__content">
+          <p class="hero-cinematic__kicker" data-i18n="hero.kicker"></p>
+          <h1 class="hero-cinematic__title" data-i18n="hero.title"></h1>
+          <hr class="rule rule--light" />
+          <p class="hero-cinematic__subtitle" data-i18n="hero.subtitle"></p>
+          <div class="hero-cinematic__actions">
+            <a class="btn btn--light" href="contacto.html" data-i18n="hero.ctaPrimary"></a>
+            <a class="btn btn--outline-light" href="#servicios" data-i18n="hero.ctaSecondary"></a>
+          </div>
+          <dl class="hero-cinematic__stats hero-cinematic__stats--single">
+            <div class="hero-stat">
+              <dt data-i18n="stats.experienceLabel"></dt>
+              <dd>
+                <span class="hero-stat__number" data-experience-years>—</span>
+                <span class="hero-stat__suffix" data-i18n="stats.yearsWord"></span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section section--paper section--head" id="servicios">
+        <div class="container narrow">
+          <h2 class="section__title section__title--center" data-i18n="services.title"></h2>
+          <p class="section__intro section__intro--center" data-i18n="services.intro"></p>
+        </div>
+
+        <div class="split-showcase">
+          <div class="split-showcase__media split-showcase__media--design" role="presentation"></div>
+          <div class="split-showcase__text">
+            <h3 class="split-showcase__heading" data-i18n="services.designTitle"></h3>
+            <p class="split-showcase__lead" data-i18n="services.designText"></p>
+          </div>
+        </div>
+
+        <div class="split-showcase split-showcase--reverse">
+          <div class="split-showcase__media split-showcase__media--build" role="presentation"></div>
+          <div class="split-showcase__text">
+            <h3 class="split-showcase__heading" data-i18n="services.buildTitle"></h3>
+            <p class="split-showcase__lead" data-i18n="services.buildText"></p>
+          </div>
+        </div>
+
+        <div class="split-showcase">
+          <div class="split-showcase__media split-showcase__media--consult" role="presentation"></div>
+          <div class="split-showcase__text">
+            <h3 class="split-showcase__heading" data-i18n="services.consultTitle"></h3>
+            <p class="split-showcase__lead" data-i18n="services.consultText"></p>
+          </div>
+        </div>
+
+        <div class="split-showcase split-showcase--reverse">
+          <div class="split-showcase__media split-showcase__media--supervision" role="presentation"></div>
+          <div class="split-showcase__text">
+            <h3 class="split-showcase__heading" data-i18n="services.supervisionTitle"></h3>
+            <p class="split-showcase__lead" data-i18n="services.supervisionText"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bim-band" aria-labelledby="bim-heading">
+        <div class="bim-band__bg" role="presentation"></div>
+        <div class="bim-band__veil"></div>
+        <div class="container bim-band__content">
+          <h2 id="bim-heading" class="bim-band__title" data-i18n="services.bimTitle"></h2>
+          <p class="bim-band__text" data-i18n="services.bimText"></p>
+        </div>
+      </section>
+
+      <section class="section section--cream trust-strip">
+        <div class="container narrow text-center">
+          <h2 class="section__title" data-i18n="home.trustTitle"></h2>
+          <hr class="rule" />
+          <p class="trust-strip__text" data-i18n="home.trustText"></p>
+        </div>
+      </section>
+
+      <section class="section section--dark pillars" aria-labelledby="pillars-heading">
+        <div class="container">
+          <h2 id="pillars-heading" class="visually-hidden" data-i18n="home.pillarsHeading"></h2>
+          <div class="pillars__grid">
+            <article class="pillar-card">
+              <div class="pillar-card__media pillar-card__media--one" role="presentation"></div>
+              <h3 class="pillar-card__title" data-i18n="home.pillar1Title"></h3>
+              <p class="pillar-card__text" data-i18n="home.pillar1Text"></p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-card__media pillar-card__media--two" role="presentation"></div>
+              <h3 class="pillar-card__title" data-i18n="home.pillar2Title"></h3>
+              <p class="pillar-card__text" data-i18n="home.pillar2Text"></p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-card__media pillar-card__media--three" role="presentation"></div>
+              <h3 class="pillar-card__title" data-i18n="home.pillar3Title"></h3>
+              <p class="pillar-card__text" data-i18n="home.pillar3Text"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--paper" id="sectores">
+        <div class="container">
+          <p class="section__kicker" data-i18n="home.sectorsKicker"></p>
+          <h2 class="section__title" data-i18n="sectors.title"></h2>
+          <div class="sectors-grid">
+            <article class="sector-tile">
+              <h3 data-i18n="sectors.health"></h3>
+              <p data-i18n="sectors.healthDesc"></p>
+            </article>
+            <article class="sector-tile">
+              <h3 data-i18n="sectors.education"></h3>
+              <p data-i18n="sectors.educationDesc"></p>
+            </article>
+            <article class="sector-tile">
+              <h3 data-i18n="sectors.transport"></h3>
+              <p data-i18n="sectors.transportDesc"></p>
+            </article>
+            <article class="sector-tile">
+              <h3 data-i18n="sectors.urban"></h3>
+              <p data-i18n="sectors.urbanDesc"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--paper" id="proyectos">
+        <div class="container">
+          <h2 class="section__title" data-i18n="projects.title"></h2>
+          <p class="section__intro" data-i18n="projects.intro"></p>
+          <div class="filters" role="toolbar" aria-label="Filtros">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-project-filter="all"
+              data-i18n="projects.filterAll"
+            ></button>
+            <button type="button" class="filter-btn" data-project-filter="design" data-i18n="projects.filterDesign"></button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-project-filter="construction"
+              data-i18n="projects.filterBuild"
+            ></button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-project-filter="supervision"
+              data-i18n="projects.filterSupervision"
+            ></button>
+          </div>
+          <div class="showcase-grid" data-projects-grid></div>
+        </div>
+      </section>
+
+      <section class="section section--cream" id="noticias">
+        <div class="container news-row">
+          <div class="news-row__head">
+            <h2 class="section__title mt-0" data-i18n="news.title"></h2>
+            <a href="blog.html" class="btn btn--ghost-dark" data-i18n="news.viewAll"></a>
+          </div>
+          <div data-news-teaser></div>
+        </div>
+      </section>
+
+      <section class="split-showcase split-showcase--reverse section--flush-bottom" id="historia">
+        <div class="split-showcase__media split-showcase__media--story" role="presentation"></div>
+        <div class="split-showcase__text split-showcase__text--padded">
+          <h2 class="section__title" data-i18n="home.storyTitle"></h2>
+          <hr class="rule" />
+          <p class="split-showcase__lead" data-i18n="home.storyText"></p>
+          <a class="link-underline" href="#nosotros" data-i18n="about.title"></a>
+        </div>
+      </section>
+
+      <section class="section section--paper" id="nosotros">
+        <div class="container about-editorial">
+          <div class="about-editorial__intro">
+            <h2 class="section__title" data-i18n="about.title"></h2>
+            <p class="about-lead" data-i18n="about.lead"></p>
+          </div>
+          <div class="about-cards">
+            <article class="about-card">
+              <h3 data-i18n="about.missionTitle"></h3>
+              <p data-i18n="about.missionText"></p>
+            </article>
+            <article class="about-card">
+              <h3 data-i18n="about.visionTitle"></h3>
+              <p data-i18n="about.visionText"></p>
+            </article>
+            <article class="about-card about-card--wide">
+              <h3 data-i18n="about.valuesTitle"></h3>
+              <p data-i18n="about.valuesList"></p>
+            </article>
+          </div>
+          <div class="legal-box">
+            <strong data-i18n="about.legalTitle"></strong>
+            <p data-i18n="about.legalText"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-ribbon" aria-labelledby="cta-heading">
+        <div class="container cta-ribbon__inner">
+          <div class="cta-ribbon__copy">
+            <h2 id="cta-heading" class="cta-ribbon__title" data-i18n="home.ctaTitle"></h2>
+            <p class="cta-ribbon__lead" data-i18n="home.ctaLead"></p>
+          </div>
+          <a class="btn btn--light btn--lg" href="contacto.html" data-i18n="hero.ctaPrimary"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer site-footer--editorial">
+      <div class="container footer-editorial">
+        <div class="footer-editorial__brand">
+          <strong class="footer-logo" data-i18n="footer.rights"></strong>
+          <p class="footer-tagline" data-i18n="footer.tagline"></p>
+          <p class="footer-note" data-i18n="footer.privacy"></p>
+        </div>
+        <div class="footer-editorial__nav">
+          <span class="footer-label" data-i18n="nav.home"></span>
+          <a href="index.html#servicios" data-i18n="nav.services"></a>
+          <a href="index.html#proyectos" data-i18n="nav.projects"></a>
+          <a href="index.html#nosotros" data-i18n="nav.about"></a>
+          <a href="blog.html" data-i18n="nav.blog"></a>
+          <a href="contacto.html" data-i18n="nav.contact"></a>
+        </div>
+        <div class="footer-editorial__contact">
+          <a href="mailto:angela.cuervo@felizzola.com.co">angela.cuervo@felizzola.com.co</a>
+          <a href="https://www.felizzola.com.co" rel="noopener noreferrer">www.felizzola.com.co</a>
+          <span>Bogotá, Colombia</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="blog.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
