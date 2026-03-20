@@ -1,5 +1,16 @@
 (function () {
+  const SITE_ORIGIN = "https://felizzola.com.co";
   let postsCache = null;
+
+  function setCanonical(href) {
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement("link");
+      link.setAttribute("rel", "canonical");
+      document.head.appendChild(link);
+    }
+    link.setAttribute("href", href);
+  }
 
   function escapeHtml(s) {
     const div = document.createElement("div");
@@ -107,6 +118,7 @@
     if (!root) return;
     const slug = getSlugFromQuery();
     if (!slug) {
+      setCanonical(SITE_ORIGIN + "/blog.html");
       showNotFound(root);
       return;
     }
@@ -114,9 +126,13 @@
       .then((posts) => {
         const post = posts.find((p) => p.slug === slug);
         if (!post) {
+          setCanonical(SITE_ORIGIN + "/blog.html");
           showNotFound(root);
           return;
         }
+        setCanonical(
+          SITE_ORIGIN + "/post.html?slug=" + encodeURIComponent(slug),
+        );
         const lang = getLang();
         let loc = post[lang];
         let fallback = false;
@@ -125,6 +141,7 @@
           fallback = lang !== "es" && post.es;
         }
         if (!loc) {
+          setCanonical(SITE_ORIGIN + "/blog.html");
           showNotFound(root);
           return;
         }
@@ -153,7 +170,10 @@
           "</a></p>";
         root.innerHTML = html;
       })
-      .catch(() => showNotFound(root));
+      .catch(() => {
+        setCanonical(SITE_ORIGIN + "/blog.html");
+        showNotFound(root);
+      });
   }
 
   function showNotFound(root) {

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felizzola.com.co/sitemap.xml
