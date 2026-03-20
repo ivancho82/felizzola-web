@@ -25,7 +25,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout web folder
         uses: actions/checkout@v4
 
       # SamKirkland/FTP-Deploy-Action: local-dir and server-dir must end with /
